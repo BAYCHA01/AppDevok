@@ -4,7 +4,9 @@
     "name_ar": "YSN TV",
     "logo": "https://i.imgur.com/YbF6qSw.png",
     "slogan": "Football Scores, Statistics & News",
-    "onesignal_app_id": "6bd309ba-4295-4546-99d9-f0441e9ff652"
+    "onesignal_app_id": "6bd309ba-4295-4546-99d9-f0441e9ff652",
+    "developer_name": "APPDEVOK",
+    "developer_email": "osb6607@gmail.com"
   },
   "football_api": {
     "enabled": true,
@@ -479,7 +481,7 @@
     }
   },
   "player_config": {
-    "use_external_player": false,
+    "use_external_player": true,
     "external_player_package": "com.ilyas.playerpro",
     "external_player_play_store_url": "https://play.google.com/store/apps/details?id=com.ilyas.playerpro"
   },
