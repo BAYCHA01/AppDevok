@@ -291,12 +291,12 @@
     "fallback_network": "admob",
     "admob": {
       "enabled": true,
-      "app_id": "ca-app-pub-9786019404931030~5874105718",
-      "banner_id": "ca-app-pub-9786019404931030/1035453799",
-      "interstitial_id": "ca-app-pub-9786019404931030/5521046604",
-      "native_id": "ca-app-pub-9786019404931030/8916319952",
-      "app_open_id": "ca-app-pub-9786019404931030/4861524874",
-      "rewarded_id": "ca-app-pub-9786019404931030/7161878442"
+      "app_id": "ca-app-pub-8091301815786143~5234600981",
+      "banner_id": "ca-app-pub-8091301815786143/5945047421",
+      "interstitial_id": "ca-app-pub-8091301815786143/3147367384",
+      "native_id": "ca-app-pub-8091301815786143/6076783050",
+      "app_open_id": "ca-app-pub-8091301815786143/9217951714",
+      "rewarded_id": "ca-app-pub-8091301815786143/4596180420"
     },
     "max": {
       "enabled": false,
@@ -418,8 +418,8 @@
         "fallback_network": "admob",
         "first_click": true,
         "first_click_only": false,
-        "show_every_clicks": 5,
-        "min_seconds_between_ads": 60,
+        "show_every_clicks": 4,
+        "min_seconds_between_ads": 30,
         "show_on_clicks": [
           "match_click",
           "highlight_click",
