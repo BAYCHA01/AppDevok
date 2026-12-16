@@ -167,78 +167,6 @@
           "type": "m3u8"
         }
       ]
-    },
-  {
-    "fixture_id": 1557480,
-    "match_label": "ريال مدريد ضد أوساسونا",
-    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
-    "servers": [
-      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b2.m3u8?token=pESZy7mPuvHO3tqrTlzzKQ2JFuw&exp=1797191697", "type": "m3u8" }
-    ]
-  },
-  {
-    "fixture_id": 1557480,
-    "match_label": "أتلتيكو مدريد ضد فالنسيا",
-    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
-    "servers": [
-      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein2.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b4.m3u8?token=9dBTNaRppDEHI8YQssewT7irWGo&exp=1797095681", "type": "m3u8" }
-    ]
-  },
-  {
-    "fixture_id": 1557480,
-    "match_label": "نابولي ضد ميلان",
-    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
-    "servers": [
-      { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/ad1.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://a16.kora-plus.li/live/ad1.m3u8?token=zkGswtxiP59C3UrzeChUNp7jE2c&exp=1797188328", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/ad1.m3u8", "type": "m3u8" }
-    ]
-  },
-  {
-    "fixture_id": 1557480,
-    "match_label": "أرسنال ضد بورنموث",
-    "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
-    "servers": [
-      { "name": "السيرفر 1", "url": "https://live.notioncraft.studio/bein1/index.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
-      { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b4.m3u8?token=9dBTNaRppDEHI8YQssewT7irWGo&exp=1797095681", "type": "m3u8" }
-    ]
-  },
-    {
-  "fixture_id": 1557480,
-  "match_label": "كريستال بالاس ضد مانشستر يونايتد",
-  "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
-  "servers": [
-    { "name": "السيرفر 1", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
-    { "name": "السيرفر 2", "url": "https://2cdn.syria-player.info/proxy.php?stream=live/bein1.m3u8", "type": "m3u8" },
-    { "name": "السيرفر 3", "url": "https://a13.kora-plus.li/live/b4.m3u8?token=9dBTNaRppDEHI8YQssewT7irWGo&exp=1797095681", "type": "m3u8" }
-  ]
-},
-    {
-  "fixture_id": 1557480,
-  "match_label": "النصر السعودي ضد الشباب",
-      "thumbnail": "https://github.com/ringy9/pic/blob/main/football-thumbnail1.png?raw=true",
-      "servers": [
-        {
-          "name": "السيرفر 1",
-          "url": "https://a13.kora-plus.li/live/thman1.m3u8?token=0eMl2IVZEC7JxLCjMiszK5qO7VA&exp=1797095724",
-          "type": "m3u8"
-        },
-        {
-          "name": "السيرفر 2",
-          "url": "https://a13.kora-plus.li/live/thman1.m3u8?token=0eMl2IVZEC7JxLCjMiszK5qO7VA&exp=1797095724",
-          "type": "m3u8"
-        },
-        {
-          "name": "السيرفر 3",
-          "url": "https://a13.kora-plus.li/live/thman1.m3u8?token=0eMl2IVZEC7JxLCjMiszK5qO7VA&exp=1797095724",
-          "type": "m3u8"
-        }
-      ]
     }
   ],
   "ads": [
@@ -291,12 +219,12 @@
     "fallback_network": "admob",
     "admob": {
       "enabled": true,
-      "app_id": "ca-app-pub-9786019404931030~5874105718",
-      "banner_id": "ca-app-pub-9786019404931030/1035453799",
-      "interstitial_id": "ca-app-pub-9786019404931030/5521046604",
-      "native_id": "ca-app-pub-9786019404931030/8916319952",
-      "app_open_id": "ca-app-pub-9786019404931030/4861524874",
-      "rewarded_id": "ca-app-pub-9786019404931030/7161878442"
+      "app_id": "ca-app-pub-8091301815786143~4087220015",
+      "banner_id": "ca-app-pub-8091301815786143/7149156769",
+      "interstitial_id": "ca-app-pub-8091301815786143/8600025143",
+      "native_id": "",
+      "app_open_id": "ca-app-pub-8091301815786143/4522993424",
+      "rewarded_id": "ca-app-pub-8091301815786143/6436896233"
     },
     "max": {
       "enabled": false,
