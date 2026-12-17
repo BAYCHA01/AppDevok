@@ -153,7 +153,7 @@
       "servers": [
         {
           "name": "السيرفر 1",
-          "url": "https://live.notioncraft.studio/bein2/index.m3u8",
+          "url": "https://live.notioncraft.studio/bein1/index.m3u8",
           "type": "m3u8"
         },
         {
