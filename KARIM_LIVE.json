@@ -201,11 +201,11 @@
     "fallback_network": "admob",
     "admob": {
       "enabled": true,
-      "app_id": "ca-app-pub-3940256099942544~3347511713",
-      "banner_id": "ca-app-pub-3940256099942544/6300978111",
-      "interstitial_id": "ca-app-pub-3940256099942544/1033173712",
-      "native_id": "ca-app-pub-3940256099942544/2247696110",
-      "app_open_id": "ca-app-pub-3940256099942544/9257395921",
+      "app_id": "ca-app-pub-8091301815786143~5234600981",
+      "banner_id": "ca-app-pub-8091301815786143/5945047421",
+      "interstitial_id": "ca-app-pub-8091301815786143/3147367384",
+      "native_id": "ca-app-pub-8091301815786143/6076783050",
+      "app_open_id": "ca-app-pub-8091301815786143/9217951714",
       "rewarded_id": ""
     },
     "max": {
