@@ -412,8 +412,8 @@
   },
   "player_config": {
     "use_external_player": true,
-    "external_player_package": "com.moaad.Player.Pro",
-    "external_player_play_store_url": "https://play.google.com/store/apps/details?id=com.moaad.Player.Pro"
+    "external_player_package": "com.ilyas.playerpro",
+    "external_player_play_store_url": "https://play.google.com/store/apps/details?id=com.ilyas.playerpro"
   },
   "telegram_popup": {
     "enabled": true,
